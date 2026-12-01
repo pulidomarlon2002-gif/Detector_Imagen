@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detector de Imágenes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Detector de Imágenes</h1>
+
+    <div class="controls">
+      <button id="btn-start" type="button">Iniciar cámara</button>
+      <button id="btn-stop" type="button" disabled>Detener</button>
+    </div>
+
+    <div id="status">Listo para detectar</div>
+
+    <div class="camera-frame">
+      <div id="webcam-container">La cámara aparecerá aquí</div>
+    </div>
+
+    <div id="label-container"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
